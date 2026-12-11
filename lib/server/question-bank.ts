@@ -29,7 +29,7 @@ export const GROUPS: Record<
 // bằng phiên bản câu hỏi cuối cùng đã được chuyên gia/đơn vị sở hữu nội dung duyệt.
 const RAW: RawQuestion[] = [
   // R — Kỹ thuật / Thực tế
-  { group: 'R', section: 'self', text: 'Yêu thích vận động.' },
+  { group: 'R', section: 'self', text: 'Yêu thích thể thao.' },
   { group: 'R', section: 'self', text: 'Thẳng thắn.' },
   { group: 'R', section: 'self', text: 'Thích làm việc với máy móc, dụng cụ.' },
   { group: 'R', section: 'self', text: 'Thích sự cụ thể, rõ ràng.' },
